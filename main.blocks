@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="JRI~UvsD97A~nqZxG{/x">list</variable><variable id="yx16uTx90Ru%N9P1c3-{">DiceValue</variable><variable id="Dx1#RbZgL9vzl=@!47x@">myImage</variable></variables><block type="device_gesture_event" id="T0yJ4(r0xAV@OLcJ/`r!" x="-57" y="-196"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="function_call" id="(zQzAf0.T_p![e%o[I+*"><mutation name="RollDice" functionid="i!Zw?DHVngMbV66|yw?7"></mutation></block></statement></block><block type="function_definition" id="rkoK*2/Ef)WCf{.Q6!}(" x="521" y="-223"><mutation name="RollDice" functionid="i!Zw?DHVngMbV66|yw?7"></mutation><field name="function_name">RollDice</field><statement name="STACK"><block type="device_show_image_offset" id="NF+upxgH5H`{EI5Uc,ve"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="lists_index_get" id="wAta649/j~%!Rf[v%}X."><value name="LIST"><block type="variables_get" id="*lI;%x~`?#DL]g}+c(e2"><field name="VAR" id="JRI~UvsD97A~nqZxG{/x">list</field></block></value><value name="INDEX"><shadow type="math_number" id="ax`_yxXfU]U:$C=e`)ku"><field name="NUM">0</field></shadow><block type="device_random" id="%VTRPMvOul)pGyVsk!-c"><value name="min"><shadow type="math_number" id="F+e3PO|3RSg(bdA-!6UE"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="uMRH-;EwNQ9=_awWwi]-"><field name="NUM">5</field></shadow></value></block></value></block></value><value name="offset"><shadow type="math_number" id="Cey:+Aiq=W0:OrAIX=%y"><field name="NUM">0</field></shadow></value><value name="interval"><shadow type="math_number" id="_wVyqrv,Swlbu!|f0}?)"><field name="NUM">400</field></shadow></value></block></statement></block><block type="function_definition" id="+@45_lK`!($=LR@5VzSh" x="245" y="-73"><mutation name="SetDicePattern" functionid="BkqBE-EcCAa+[esm7|Q~"></mutation><field name="function_name">SetDicePattern</field><statement name="STACK"><block type="variables_set" id="gg/FC8MO9||f~tYi)N4G"><field name="VAR" id="JRI~UvsD97A~nqZxG{/x">list</field><value name="VALUE"><block type="lists_create_with" id="Q{/;9U6~~JJ2833$KHpl" inline="false"><mutation items="6" horizontalafter="3"></mutation><value name="ADD0"><block type="device_build_image" id="G+aE%#``X3H;8F/EoCoK"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD1"><block type="device_build_image" id="Zmj6fzi8]R4,m(99uq-y"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . . . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD2"><block type="device_build_image" id="7hQH$A%HLiL_xZZq^vR`"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . # . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD3"><block type="device_build_image" id="sdP#LtMLPE:h*_ECnplO"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD4"><block type="device_build_image" id="PqRWL.z-PzX;IfWJO+pC"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD5"><block type="device_build_image" id="#6Q%*^5V1ON0*(w!f)R#"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # . # . 
+        . # . # . 
+        . . . . .
+        `</field></block></value></block></value></block></statement></block><block type="pxt-on-start" id="%tfAMuJnLi$Lv3YhN?I/" x="0" y="0"><statement name="HANDLER"><block type="function_call" id="W(q6uq]U{M}sETe8X6az"><mutation name="SetDicePattern" functionid="BkqBE-EcCAa+[esm7|Q~"></mutation><next><block type="function_call" id="9*m%_6;d16}$gU+ZMo=A"><mutation name="RollDice" functionid="i!Zw?DHVngMbV66|yw?7"></mutation></block></next></block></statement></block></xml>
